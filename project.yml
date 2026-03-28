@@ -1,0 +1,21 @@
+name: MatteUtbildning
+options:
+  bundleIdPrefix: se.erikedin
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  MatteUtbildning:
+    type: application
+    platform: iOS
+    sources: [MatteUtbildning]
+    info:
+      path: MatteUtbildning/Info.plist
+      properties:
+        CFBundleDisplayName: MatteLäraren
+        CFBundleIdentifier: se.erikedin.matteutbildning
+        UILaunchStoryboardName: LaunchScreen
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    settings:
+      SWIFT_VERSION: "6.0"
+      PRODUCT_BUNDLE_IDENTIFIER: se.erikedin.matteutbildning
